@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <!-- Style css  -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <h2 id="demo">My first JavaScript</h2>
+    <button onclick="document.getElementById('result').innerHTML=Date()">click me</button>
+    <h4 id="result"></h4>
+
+    <!-- =============================================== -->
+
+    <h2>What Can JavaScript Do?</h2>
+    <p>JavaScript can change HTML attribute values.</p>
+    <p>In this case JavaScript changes the value of the src (source) attribute of an image.</p>
+    
+    <button onclick="document.getElementById('myImage').src= 'img/pic_bulbon.gif'">turn on</button>
+    <img src="img/pic_bulboff.gif" id="myImage">
+    <button onclick="document.getElementById('myImage').src= 'img/pic_bulboff.gif'">turn off</button>
+
+     <!-- main js  -->
+      <script src="js/main.js"></script>
+
+</body>
+
+</html>
